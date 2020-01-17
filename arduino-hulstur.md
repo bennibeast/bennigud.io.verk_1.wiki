@@ -5,4 +5,5 @@ maður þarf að mæla ansi mikið og breyta hlutum og sja hvernig þetta passar
 
 verkferlið
 eg notaði tinkercad til að hanna kassan minn til að hann getur farið i prentun svo eg geti fengið hann i hendur og tekið hann ur tölvuskjanum og það er allt held eg
-[hönnun af kassanum](https://github.com/bennibeast/bennigud.io.verk_1/blob/master/kassi.stl)
+[hönnun af teikningu](https://www.tinkercad.com/things/kfu4hh2zzOG-kassi)
+[download af teikningu](https://github.com/bennibeast/bennigud.io.verk_1/blob/master/kassi%20(2).stl)
