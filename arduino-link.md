@@ -1,1 +1,0 @@
-[linkur](https://github.com/bennibeast/bennigud.io.verk_1/wiki/arduino-hulstur)
