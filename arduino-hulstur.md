@@ -9,3 +9,6 @@
 * [hönnun af teikningu](https://www.tinkercad.com/things/kfu4hh2zzOG-kassi)
 * [download af teikningu](https://github.com/bennibeast/bennigud.io.verk_1/blob/master/kassi%20(2).stl)
 ![](https://github.com/bennibeast/bennigud.io.verk_1/blob/master/Saved%20Pictures/Screenshot_2.png)
+* ### herna er arduino i hulstrinu
+![](https://github.com/bennibeast/bennigud.io.verk)
+*### það sem for urskeiðis var að kassin var of litill og hann var mjög brothættur og það var ekki hægt að loka honum og götin sem eg gerði ofan a voru tilgangslaus þannig það gerði ekkert og hann var lika of har þannig það var ekki hægt að tengja hann við rafmagn til þess að nota hann þegar hann var i botninum 
