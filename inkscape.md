@@ -1,1 +1,1 @@
-ettu rassgatið mitt
+https://github.com/bennibeast/bennigud.io.verk_1/blob/master/logo.svg
